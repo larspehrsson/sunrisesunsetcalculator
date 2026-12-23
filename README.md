@@ -65,6 +65,18 @@ Use `-r linux-arm64` on an ARM machine.
 
 `build.sh` is the author's own deploy script. It publishes the app, copies it to the server over SSH, restarts the container and checks that it works. To use it yourself, put `DEPLOY_HOST=user@host` in a `.env` file and check the other settings at the top of the script.
 
+## Usage log
+
+Every API request is written to the console, so it shows up in `docker logs` (times are UTC):
+
+```
+2026-12-23 02:30:00Z info: SunsetSunriseCore.UsageLogMiddleware[0] 203.0.113.5 GET /SunsetSunrise/GetSunData/55.67/12.56/Copenhagen -> 200 in 45 ms, "iOS/26.0 dataaccessd/1.0"
+```
+
+Behind a reverse proxy, the proxy must send `X-Forwarded-For`, otherwise the log shows the proxy's address. The header is only trusted from private network addresses.
+
+IP addresses and coordinates can be personal data, so keep that in mind if you host this for others.
+
 ## Tests
 
 ```sh
