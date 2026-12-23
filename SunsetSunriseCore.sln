@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30523.141
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SunsetSunriseCore", "src\SunsetSunriseCore\SunsetSunriseCore.csproj", "{ED1670AE-A37E-4F90-9974-8967D1942BB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SunsetSunriseCoreTests", "tests\SunsetSunriseCoreTests\SunsetSunriseCoreTests.csproj", "{81210DA8-5D48-4F87-B9A5-BF65FEE64585}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ED1670AE-A37E-4F90-9974-8967D1942BB2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED1670AE-A37E-4F90-9974-8967D1942BB2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED1670AE-A37E-4F90-9974-8967D1942BB2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED1670AE-A37E-4F90-9974-8967D1942BB2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7716A193-058A-4BBE-B822-23E0A2C92814}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7716A193-058A-4BBE-B822-23E0A2C92814}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7716A193-058A-4BBE-B822-23E0A2C92814}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7716A193-058A-4BBE-B822-23E0A2C92814}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81210DA8-5D48-4F87-B9A5-BF65FEE64585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81210DA8-5D48-4F87-B9A5-BF65FEE64585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81210DA8-5D48-4F87-B9A5-BF65FEE64585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81210DA8-5D48-4F87-B9A5-BF65FEE64585}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E2384D24-DF78-4B62-AD18-98DEE29FE51C}
+	EndGlobalSection
+	GlobalSection(MonoDevelopProperties) = preSolution
+		Policies = $0
+		$0.DotNetNamingPolicy = $1
+		$1.DirectoryNamespaceAssociation = PrefixedHierarchical
+		$0.TextStylePolicy = $2
+		$2.inheritsSet = null
+		$2.scope = text/x-csharp
+		$0.CSharpFormattingPolicy = $3
+		$3.scope = text/x-csharp
+		$0.TextStylePolicy = $4
+		$4.FileWidth = 80
+		$4.TabsToSpaces = True
+		$4.scope = text/plain
+		$0.TextStylePolicy = $5
+		$5.inheritsSet = null
+		$5.scope = text/x-json
+		$0.TextStylePolicy = $6
+		$6.inheritsSet = null
+		$6.scope = text/x-web
+	EndGlobalSection
+EndGlobal
